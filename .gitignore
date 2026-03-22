@@ -1,0 +1,6 @@
+chatgpt_cookies.json
+chatgpt_profile/
+__pycache__/
+*.pyc
+*.png
+debug_*.py
